@@ -1,0 +1,14 @@
+# -------------- Node.js Start -----------------
+
+# ignore the modules
+node_modules/
+package-lock.json
+
+# ignore the files
+files/
+pictures/
+
+# ignore the .env
+
+.env
+# -------------- Node.js End -----------------
